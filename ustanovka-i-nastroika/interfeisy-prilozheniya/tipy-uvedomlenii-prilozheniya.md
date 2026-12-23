@@ -8,7 +8,7 @@
 
 1.  На портале Битрикс24 в меню слева откройте раздел **Приложения** и выберите Олчат Telegram.<br>
 
-    <figure><img src="../../.gitbook/assets/image (682).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (678).png" alt=""><figcaption></figcaption></figure>
 2.  На главной странице приложения нажмите на значок настроек ⚙ в правом верхнем углу.<br>
 
     <figure><img src="../../.gitbook/assets/image (692).png" alt=""><figcaption></figcaption></figure>
@@ -28,7 +28,7 @@
 
 * При выборе способа **Получение кода** при авторизации коннектора (ввод номера телефона → ожидание кода от Telegram):
 
-<figure><img src="../../.gitbook/assets/image (753).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (738).png" alt=""><figcaption></figcaption></figure>
 
 * При выборе способа авторизации через QR-код:
 
@@ -39,7 +39,7 @@
     <figure><img src="../../.gitbook/assets/image (699).png" alt=""><figcaption></figcaption></figure>
 * При потере сессии или выходе из аккаунта придёт уведомление **Не подключено**.
 
-<figure><img src="../../.gitbook/assets/image (732).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (729).png" alt=""><figcaption></figcaption></figure>
 
 Также Олчат Telegram предупредит об окончании тестового периода за 24 часа. Когда тестовый период завершится, придёт уведомление, что коннектор необходимо оплатить.
 
